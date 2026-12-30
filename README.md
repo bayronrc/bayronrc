@@ -42,6 +42,7 @@
 ### Connect
 
 - **Portfolio:** [bayronrc.vercel.app](https://bayronrc.vercel.app)
+- **LinkedIn:** [linkedin.com/in/bayron](https://www.linkedin.com/in/bayron/)
 - **Email:** [ryshen98@outlook.com](mailto:ryshen98@outlook.com)
 - **GitHub:** [bayronrc](https://github.com/bayronrc)
 - **X / Twitter:** [@bayron_dev](https://twitter.com/bayron_dev)
